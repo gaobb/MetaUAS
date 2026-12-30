@@ -6,6 +6,7 @@
 > Official PyTorch Implementation of [MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta-Learning](https://proceedings.neurips.cc/paper_files/paper/2024/file/463a91da3c832bd28912cd0d1b8d9974-Paper-Conference.pdf), NeurIPS 2024.
 
 ## Updates
+- [2026-12-30] 🔥 Check out our latest work [UniADet, NeurIPS 2026](https://github.com/gaobb/UniADet), a simple, efficient, and language-free framework for universal visual anomaly detection that achieves state-of-the-art zero- and few-shot performance with only 0.02M learnable parameters.
 
 - [2026-02-05]: Added 1-shot MetaUAS results on Real-IAD and Real-IAD-Variety datasets.
 
@@ -59,12 +60,91 @@ If you find this code useful in your research, please consider citing us:
 @inproceedings{gao2024metauas,
   title  = {MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta-Learning},
   author = {Gao, Bin-Bin},
-  booktitle = {Advances in Neural Information Processing Systems},
+  booktitle = {NeurIPS},
   pages = {39812--39836},
   year = {2024}
 }
 ```
+Please also consider citing the following related works from our team if you find them useful in your research:
+```
+# Zero and Few-shot Anomaly Detection
+@inproceedings{uniadet,
+  title={One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection},
+  author={Gao, Bin-Bin},
+  booktitle={NeurIPS},
+  year={2026},
+}
 
+@inproceedings{adaptclip,
+  title={AdaptCLIP: Adapting CLIP for Universal Visual Anomaly Detection},
+  author={Gao, Bin-Bin and Zhou, Yue and Yan, Jiangtao and Cai, Yuezhi and Zhang, Weixi and Wang, Meng and Liu, Jun and Liu, Yong and Wang, Lei and Wang, Chengjie},
+  booktitle={AAAI}
+  year={2026}
+}
+
+@article{icas,
+  title={iCAS: An in-context anomaly segmentation framework for industrial visual inspection},
+  author={Deng, Hanqiu and Gao, Bin-Bin and Jiang, Xi and Liu, Yong and Wang, Chengjie and Li, Xingyu},
+  journal={Pattern Recognition},
+  pages={115085},
+  year={2026},
+}
+
+# Anomaly Generation
+@inproceedings{anogen,
+  title={Few-Shot Anomaly-Driven Generation for Anomaly Classification and Segmentation},
+  author={Gui, Guan and Gao, Bin-Bin and Liu, Jun and Wang, Chengjie and Wu, Yunsheng},
+  booktitle={ECCV},
+  year={2024}
+}
+
+@inproceedings{unidg,
+  title={UniDG: unified defect generation via defect-context editing},
+  author={Fan, Yuanting and Liu, Jun and Gao, Bin-Bin and Chen, Xiaochen and Lin, Yuhuan and Dai, Zhewei and Zhan, Jiawei and Wang, Chengjie},
+  booktitle={NeurIPS},
+  year={2026}
+}
+
+# Multi-class Anomaly Detection
+@inproceedings{onenip,
+  title={Learning to Detect Multi-class Anomalies with Just One Normal Image Prompt},
+  author={Gao, Bin-Bin},
+  booktitle={ECCV},
+  year={2024}
+}
+
+@article{d2rec,
+  title  = {Dual-Masked and Discriminative Reconstruction for Unified Vision Anomaly Detection},
+  author = {Gao, Bin-Bin},
+  booktitle = {IEEE Transactions on Image Processing},
+  pages = {4701-4712},
+  year = {2026}
+}
+
+# Anomaly Detection Benchmarks
+@inproceedings{real-iad,
+        title={Real-iad: A real-world multi-view dataset for benchmarking versatile industrial anomaly detection},
+        author={Wang, Chengjie and Zhu, Wenbing and Gao, Bin-Bin and Gan, Zhenye and Zhang, Jiangning and Gu, Zhihao and Qian, Shuguang and Chen, Mingang and Ma, Lizhuang},
+        booktitle={CVPR},
+        year={2024}
+      }
+      
+@inproceedings{real-iad-d3,
+        title={Real-IAD D3: A Real-World 2D/Pseudo-3D/3D Dataset for Industrial Anomaly Detection},
+        author={Zhu, Wenbing and Wang, Lidong and Zhou, Ziqing and Wang, Chengjie and Pan, Yurui and Zhang, Ruoyi and Chen, Zhuhao and Cheng, Linjie and Gao, Bin-Bin and Zhang, Jiangning and others},
+        booktitle={CVPR},
+        year={2025}
+      }
+
+@article{real-iad-variety,
+  title={Real-iad variety: Pushing industrial anomaly detection dataset to a modern era},
+  author={Zhu, Wenbing and Wang, Chengjie and Gao, Bin-Bin and Zhang, Jiangning and Jiang, Guannan and Hu, Jie and Gan, Zhenye and Wang, Lidong and Zhou, Ziqing and Zhang, Jianghui and others},
+  journal={Pattern Recognition},
+  pages={113354},
+  year={2026},
+}
+
+```
 
 ## Star History
 
